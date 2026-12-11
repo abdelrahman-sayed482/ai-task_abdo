@@ -1,0 +1,14 @@
+# مكتبات النسختين (Gradio + Streamlit) - Streamlit Cloud بيقرا الملف ده من جذر الريبو
+streamlit
+gradio
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-huggingface
+langchain-chroma
+langchain-google-genai
+chromadb
+pypdf
+python-dotenv
+sentence-transformers

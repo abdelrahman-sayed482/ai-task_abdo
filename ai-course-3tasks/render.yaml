@@ -1,0 +1,25 @@
+# Render Blueprint: بيخلي الاستضافة كلها معلنة في الكود بدل ما تتظبط بالكليك
+services:
+  - type: web
+    name: mr-zaka-chatbot
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run task2-chatbot/streamlit_app.py --server.port $PORT --server.address 0.0.0.0
+    envVars:
+      - key: PROVIDER
+        value: google
+      - key: GEMINI_API_KEY
+        sync: false
+
+  - type: web
+    name: egypt-climate-rag
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run task3-rag/streamlit_app.py --server.port $PORT --server.address 0.0.0.0
+    envVars:
+      - key: PROVIDER
+        value: google
+      - key: GEMINI_API_KEY
+        sync: false
